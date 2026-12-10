@@ -39,7 +39,4 @@ This is my first Machine Learning project. The goal is to predict students' exam
 - Training and testing a model
 - Evaluating regression predictions
 
-## Future Improvements
-- Try other regression algorithms.
-- Improve model performance.
-- Build a simple interface for making predictions.
+
